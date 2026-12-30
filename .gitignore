@@ -13,3 +13,6 @@ videos/HD
 *.tmp
 videos/Policy Video editable/
 videos/Climate Video editable/
+# Données personnelles (identifiants de panel, IP) et microdonnées
+my_data_reg.rds
+identifiants/
